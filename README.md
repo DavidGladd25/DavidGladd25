@@ -2,6 +2,10 @@
 
 Exploring defensive cybersecurity, software engineering, machine learning and cloud security through reproducible lab projects.
 
+## Flagship application
+
+[Aegis360](https://github.com/DavidGladd25/Aegis360) — integrated Python, Java, C++, SQL and JavaScript security intelligence lab.
+
 | Project | Focus |
 |---|---|
 | [CyberWatch-SOC](https://github.com/DavidGladd25/CyberWatch-SOC) | Python, SQLite, incident triage and local dashboard |
