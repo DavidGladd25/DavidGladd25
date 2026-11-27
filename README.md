@@ -6,6 +6,8 @@ AI-assisted learning projects in defensive security, software engineering, machi
 
 A local dashboard that brings together six defensive security modules. FastAPI serves the results from bundled examples, and SQLite stores investigation records. In the authentication demo, repeated failures followed by a successful sign-in produce two alerts. Each alert links to the events that triggered it. The dashboard and API have been checked in Docker on localhost.
 
+**[▶ Watch the Aegis360 video demo (53 seconds)](demos/Aegis360-video-demo.mp4)**
+
 ### Aegis360 demo · Investigate a suspicious sign-in
 
 This walkthrough uses Aegis360’s built-in synthetic login scenario. All seven events below come from the same sample account (`lab-user`) and source (`192.0.2.10`).
@@ -36,6 +38,8 @@ The sign-in succeeds while six failures for the same account and source are stil
 ## CyberWatch-SOC
 
 A local detection engineering lab that replays saved Windows and Linux authentication logs. It builds a UTC timeline, reports duplicate and malformed records, and links suspicious login activity to the events behind each alert. The local app tracks incident status in SQLite and supports CSV exports.
+
+**[▶ Watch the CyberWatch-SOC video demo (53 seconds)](demos/CyberWatch-SOC-video-demo.mp4)**
 
 ## Supporting labs
 
