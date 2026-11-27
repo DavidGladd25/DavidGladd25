@@ -1,18 +1,23 @@
 # Technology Portfolio
 
-Exploring defensive cybersecurity, software engineering, machine learning and cloud security through reproducible lab projects.
+AI-assisted learning projects in defensive security, software engineering, machine learning, and cloud security. The source repositories are private. This page summarizes what each lab demonstrates.
 
-## Flagship application
+## Aegis360
 
-[Aegis360](https://github.com/DavidGladd25/Aegis360) — integrated Python, Java, C++, SQL and JavaScript security intelligence lab.
+A local dashboard that brings together six defensive security modules. FastAPI serves the results from bundled examples, and SQLite stores investigation records. In the authentication demo, repeated failures followed by a successful sign-in produce two alerts. Each alert links to the events that triggered it. The dashboard and API have been checked in Docker on localhost.
 
-| Project | Focus |
+## CyberWatch-SOC
+
+A local detection engineering lab that replays saved Windows and Linux authentication logs. It builds a UTC timeline, reports duplicate and malformed records, and links suspicious login activity to the events behind each alert. The local app tracks incident status in SQLite and supports CSV exports.
+
+## Supporting labs
+
+| Lab | What it demonstrates |
 |---|---|
-| [CyberWatch-SOC](https://github.com/DavidGladd25/CyberWatch-SOC) | Python, SQLite, incident triage and local dashboard |
-| [SentinelAI](https://github.com/DavidGladd25/SentinelAI) | Synthetic ML classification benchmark |
-| [NetGuard-IDS](https://github.com/DavidGladd25/NetGuard-IDS) | C++ offline network-flow analysis |
-| [VulnScope](https://github.com/DavidGladd25/VulnScope) | Java advisory prioritization |
-| [ZeroTrust-Auth](https://github.com/DavidGladd25/ZeroTrust-Auth) | Java deny-by-default authorization policy |
-| [CloudGuard](https://github.com/DavidGladd25/CloudGuard) | Python offline infrastructure configuration audit |
+| SentinelAI | Evaluating an authentication-risk classifier with scikit-learn and synthetic data |
+| NetGuard-IDS | Reviewing saved network-flow examples in C++ |
+| VulnScope | Ranking supplied vulnerability advisories by severity in Java |
+| ZeroTrust-Auth | Testing deny-by-default access rules with sample identity and device attributes |
+| CloudGuard | Reviewing S3 public access block settings in a saved Terraform plan |
 
-These AI-assisted learning projects use synthetic or offline fixtures. See each repository for setup instructions, scope and limitations. Initial implementations are published; independent execution and validation are pending.
+These labs use synthetic or offline examples. Independent validation of the standalone supporting labs is pending.
